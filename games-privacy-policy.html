@@ -158,11 +158,16 @@
           <tr><td>Vibration (VIBRATE)</td><td>Games with haptics</td><td>Haptic feedback during gameplay. You can turn it off in the game settings.</td></tr>
           <tr><td>Internet (INTERNET)</td><td>Games with ads or Firebase services</td><td>Loading ads, downloading game settings and sending crash reports (and analytics, in games with analytics).</td></tr>
           <tr><td>View network connections (ACCESS_NETWORK_STATE)</td><td>Games with ads or Firebase services</td><td>Checking whether you are online before loading ads or game settings, or sending crash reports.</td></tr>
-          <tr><td>Advertising ID (AD_ID)</td><td>Games with ads</td><td>Allowing ad services to use your advertising ID.</td></tr>
+          <tr><td>Keep device awake (WAKE_LOCK)</td><td>Games with ads or Firebase services</td><td>Lets Google’s libraries finish short background tasks, such as sending queued crash reports or analytics, without the device going to sleep.</td></tr>
+          <tr><td>Foreground service (FOREGROUND_SERVICE)</td><td>Games with ads or Firebase services</td><td>Added by Android’s WorkManager library, which Google’s libraries use to schedule background work. Our games do not run visible foreground services.</td></tr>
+          <tr><td>Advertising ID (AD_ID)</td><td>Games with ads</td><td>Allowing ad services to use your advertising ID. Google Analytics for Firebase is set not to collect it.</td></tr>
+          <tr><td>Android ad services (ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION, ACCESS_ADSERVICES_TOPICS)</td><td>Games with ads</td><td>Added by Google AdMob so it can use Android’s Privacy Sandbox features on devices that support them: the ad services ID, ad measurement (attribution) and interest topics worked out on your device. You can manage these in your device’s ad privacy settings.</td></tr>
+          <tr><td>Install referrer (BIND_GET_INSTALL_REFERRER_SERVICE)</td><td>Games with ads or Firebase services</td><td>Lets Google’s libraries read from Google Play how the game was installed (for example, from which Play Store page or campaign), for measurement.</td></tr>
           <tr><td>Google Play Billing (com.android.vending.BILLING)</td><td>Games with in-app purchases</td><td>Making and restoring in-app purchases through Google Play.</td></tr>
           <tr><td>Notifications (POST_NOTIFICATIONS)</td><td>Games with reminders</td><td>Showing optional local reminders. On Android 13 and later the game asks your permission first. See <a href="#future" class="card-link">section 9</a>.</td></tr>
         </tbody>
       </table></div>
+      <p class="section-text">Apps also contain an internal permission named after the app (for example, com.HopeTechnologies.ParcelFitPacktheBox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION). Android adds it automatically so that the game’s own components can talk to each other; it gives no access to your data.</p>
       <p class="section-text">Our games do not access your camera, microphone, contacts, photos or files, phone calls, SMS or location.</p>
 
       <h3 class="h3" id="future">9. Notifications, ratings and planned features</h3>
