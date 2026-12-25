@@ -2411,7 +2411,7 @@ ol.privacy-list { list-style: decimal; }
 .studio-trailer-play {
   position: absolute;
   top: 50%;
-  left: 76%;
+  left: 7%;
   display: grid;
   place-items: center;
   width: 58px;
@@ -2421,12 +2421,13 @@ ol.privacy-list { list-style: decimal; }
   font-size: 2.4rem;
   border-radius: 50%;
   box-shadow: 0 0 0 8px hsla(42, 99%, 46%, 0.3);
-  transform: translate(-50%, -50%);
+  transform: translateY(-50%);
   transition: var(--transition);
 }
 
 @media (min-width: 576px) {
   .studio-trailer-play {
+    left: 8%;
     width: 72px;
     height: 72px;
     font-size: 2.8rem;
