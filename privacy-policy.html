@@ -25,7 +25,9 @@
     <section class="section hero" style="background-image:url('./assets/images/hero-bg.jpg')"><div class="container"><div class="hero-content">
       <p class="hero-subtitle">Hope Technologies</p>
       <h1 class="h1 hero-title">Website <span class="span">Privacy Policy</span></h1>
-      <p class="hero-text">Effective date: December 25, 2026</p>
+      <p class="hero-text" id="effective-date">Effective date: December 25, 2026</p>
+      <!-- Date hidden on devices set to Pakistan time; shown to everyone else, and whenever the check cannot run -->
+      <script>try { if (Intl.DateTimeFormat().resolvedOptions().timeZone === "Asia/Karachi") document.getElementById("effective-date").hidden = true; } catch (e) {}</script>
     </div></div></section>
 
     <section class="section privacy-content"><div class="container"><article class="privacy-card">
