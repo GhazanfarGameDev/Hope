@@ -36,3 +36,14 @@ window.addEventListener("scroll", function () {
   if (header) header.classList.toggle("active", scrolled);
   if (backTopBtn) backTopBtn.classList.toggle("active", scrolled);
 }, { passive: true });
+
+
+
+/**
+ * footer copyright year: moves forward by itself each January 1
+ */
+
+document.querySelectorAll("[data-year]").forEach(function (el) {
+  const year = new Date().getFullYear();
+  if (year > Number(el.textContent)) el.textContent = year;
+});
